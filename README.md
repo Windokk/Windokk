@@ -1,5 +1,5 @@
 
-# Hey, I'm Windokk, a junior developer passionate about game development and low-level programming
+# Hey, I'm Windokk, a junior developer passionate about game/simulation development and low-level programming
 
 ## Tech
 
@@ -7,7 +7,7 @@
 
 **Engines:** Unreal Engine 4/5 (C++ & Blueprints) ; Unity ; pygame
 
-**Interests:** low-level programming, simulation, electronics, cinema, digital art
+**Interests:** low-level programming, simulation, electronics, cinema, digital art, fpv drones
 
 ## Projects i'm working onto right now 👨‍💻
 
